@@ -1,0 +1,41 @@
+#   Пути
+#Корневая папка
+scr.dir = src
+#Скомпилированные файлы
+build.dir = build
+#Для готового jar-ника
+dist.dir = dist
+#Библиотеки
+lib.dir = lib
+
+#   jar и манифест
+#Имя jar-ника
+jar.name = lab3.jar
+#Главный класс
+main.class = main.java.org.controller.PointBean
+#Версия сборки
+version 1.0
+
+#   scp
+
+
+#   SVN
+#для фалов изменения которых требует commit
+watch.classes = ...
+
+#   Alt
+#Альтернативное название файлов
+replace.from = ...
+replace.to = ...
+
+#   Музыка
+#Музыкальные файлы?
+music.file = sound/...
+
+#   Локализация
+#Файлы с локализацией
+locales.src.dir = src/locales
+locales.build.dir = build/locales
+#   Git
+#локальный репозиторий git
+git.repo = .

@@ -1,0 +1,11 @@
+package main.java.org.service;
+
+/// контракт сервиса
+
+import org.entity.ResultEntity;
+
+public interface IPointCheckerService {
+
+    ResultEntity process(double x, double y, double r, String localTime);
+
+}

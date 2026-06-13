@@ -1,0 +1,4 @@
+mail.user = ya.ustau.vse.vremya@gmail.com
+mail.password = tmsjutpolazehmaf
+mail.from = ya.ustau.vse.vremya@gmail.com
+mail.to = p_u_f_i_k_07.w.o.t@mail.ru

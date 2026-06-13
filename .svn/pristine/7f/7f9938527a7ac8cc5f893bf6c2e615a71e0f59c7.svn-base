@@ -1,0 +1,29 @@
+package main.java.org.service;
+
+import org.exception.ValidationException;
+
+/// проверка входных данных
+
+public class PointValidator {
+    public void validate(double x, double y, double r) {
+
+        /// R: {2...5}
+        if (r <= 2 || r >= 5) {
+            throw new ValidationException("R должно находиться в диапазоне {2 ... 5}");
+        }
+
+        /// X: {-5...5} + условие целостности
+        if (x <= -5 || x >= 5) {
+            throw new ValidationException("X должен находиться в диапазоне {-5 ... 5} с шагом 1");
+        }
+        if (Math.abs(x - Math.round(x)) > 0.000001) {
+            throw new ValidationException("X должен быть целым числом");
+        }
+
+        /// Y: {-3...5}
+        if (y <= -3 || y >= 5) {
+            throw new ValidationException("Y должен находиться в диапазоне {-3 ... 5}");
+        }
+    }
+}
+
